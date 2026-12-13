@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#077 Tic Tac Toe AI — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Tic tac toe logo"><rect x="6" y="6" width="52" height="52" fill="#fff" stroke="#111" stroke-width="4"/><path d="M23 6v52M41 6v52M6 23h52M6 41h52" stroke="#111" stroke-width="3"/><path d="M11 11l7 7M18 11l-7 7" stroke="#d90429" stroke-width="4"/><circle cx="50" cy="50" r="6" fill="none" stroke="#0353a4" stroke-width="4"/></svg>
+<div><div class="kicker">#077 · Intermediate</div><h1>Tic Tac Toe AI</h1><div>You are X. The machine is O. Hard mode cannot lose — prove it.</div></div></header>
+<main><div class="grid">
+<section>
+<p class="status" id="status" role="status">Your move, X.</p>
+<div class="board" id="board" role="grid" aria-label="Tic tac toe board"></div>
+<p><button class="action" id="newRound">New round</button>
+<button class="action alt" id="aiFirst">AI starts</button></p>
+</section>
+<aside class="panel"><h2>Scoreboard</h2>
+<div class="score">
+<div><b id="scoreX">0</b>You (X)</div><div><b id="scoreD">0</b>Draws</div><div><b id="scoreO">0</b>AI (O)</div>
+</div>
+<label for="difficulty">Difficulty</label>
+<select id="difficulty"><option value="easy">Easy — plays randomly</option>
+<option value="medium">Medium — minimax with mistakes</option>
+<option value="hard" selected>Hard — full minimax (unbeatable)</option></select>
+<button class="action alt" id="resetScore">Reset score</button>
+<h2 style="margin-top:22px">How the AI thinks</h2>
+<p class="note">Minimax explores every possible continuation of the game and picks the move with the best guaranteed outcome, assuming you also play perfectly. Wins sooner score higher than wins later, so Hard mode finishes fast and never loses — the best you can force is a draw. Medium uses the same brain but blunders on purpose sometimes; Easy just picks random empty cells. Score and difficulty persist on this device.</p>
+<p class="note" id="lastMove"></p>
+</aside></div></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
